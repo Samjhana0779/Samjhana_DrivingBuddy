@@ -1,5 +1,5 @@
 # About Safe_DrivingBuddy
-Safe Driving Buddy is a web application that helps drivers identify potentially dangerous roads and intersections before they travel. The app allows users to enter a city and state, then displays a map showing locations where traffic accidents have occurred. By visualizing accident data, the application helps drivers become more aware of high-risk areas and make safer travel decisions.
+Safe Driving Buddy is a Python-based data analysis and visualization project that helps users explore traffic crash patterns in Iowa using Fatality Analysis Reporting System (FARS) data. The project combines crash datasets, analyzes trends, and creates interactive maps and visualizations that highlight high-risk locations, roadway conditions, weather factors, and other characteristics associated with fatal crashes. By visualizing crash data, the project supports greater awareness of traffic safety risks and encourages informed travel decisions.
 
 ## Iowa Crash Analysis 
 This project analyzes crash data from the National Highway Traffic Safety Administration (NHTSA) Fatality Analysis Reporting System (FARS). The notebook loads crash records, combines multiple years of data, and generates visualizations and maps to identify crash patterns, geographic hotspots, and temporal trends across Iowa.
@@ -86,9 +86,10 @@ The script creates one JSON file for each selected year.
 Example:
 
 Iowa_crashes/
-├── iowa_fars_2020.json
-├── iowa_fars_2021.json
-└── iowa_fars_2022.json
+
+iowa_fars_2020.json,
+iowa_fars_2021.json,
+iowa_fars_2022.json,
 
 ## Combining Multiple Years
 When more than one year is downloaded, the yearly JSON files can be combined into a single dataset.
@@ -97,11 +98,12 @@ When more than one year is downloaded, the yearly JSON files can be combined int
 Example:
 
 Iowa_crashes/
-├── iowa_fars_2020.json
-├── iowa_fars_2021.json
-├── iowa_fars_2022.json
-├── iowa_fars_2023.json
-└── iowa_fars_2024.json
+
+iowa_fars_2020.json,
+iowa_fars_2021.json,
+iowa_fars_2022.json,
+iowa_fars_2023.json,
+iowa_fars_2024.json,
 
 ### Step 2: Place Files in a Single Folder
 Store all yearly JSON files in the same directory.
@@ -120,7 +122,7 @@ The combine process keeps only variables shared across all selected years. For t
 
 ## Visualizations and Findings
 ### Intersection Crash Map
-![Intersection Crash Map](image-1.png)
+![Intersection Crash Map.png](images/image-1.png)
 
 Technique: 
 This visualization uses an interactive Folium map to display fatal crash locations across Iowa. Each crash is plotted using latitude and longitude coordinates from the FARS dataset. Marker colors represent the type of intersection where the crash occurred.
@@ -129,7 +131,7 @@ Take-Home Message:
 Most fatal crashes occurred at locations that were not intersections, as shown by the large number of blue markers. Four-way intersections and T-intersections also account for a notable number of crashes, while crashes at roundabouts and Y-intersections are relatively uncommon. The map suggests that roadway safety efforts should focus not only on intersections but also on road segments between intersections, where many fatal crashes occur.
 
 ### Light Condition Crash Map
-![Light Condition Crash Map](image-2.png)
+![Light Condition Crash Map](images/image-2.png)
 
 Technique:
 This visualization uses an interactive Folium map to display fatal crash locations across Iowa. Each crash is plotted using latitude and longitude coordinates from the FARS dataset. Marker colors represent the lighting conditions reported at the time of the crash.
@@ -138,7 +140,7 @@ Take-Home Message:
 Most fatal crashes occurred during daylight conditions, as indicated by the large number of green markers. However, a substantial number of crashes also occurred during dark conditions, both on lighted and unlighted roadways. This suggests that crash risk exists throughout the day and highlights the importance of roadway visibility and driver awareness under different lighting conditions.
 
 ### Collision Crash Map
-![Collision Crash Map](image-3.png)
+![Collision Crash Map](images/image-3.png)
 
 Technique:
 This visualization uses an interactive Folium map to display fatal crash locations across Iowa. Each crash is plotted using latitude and longitude coordinates from the FARS dataset. Marker colors represent the type of collision reported for each crash.
@@ -147,7 +149,7 @@ Take-Home Message:
 The map shows that crashes occur throughout Iowa and involve a variety of collision types. The large number of green markers indicates that single-vehicle, unknown, or other collision types make up a substantial portion of fatal crashes. Angle collisions, head-on collisions, and front-to-rear collisions are also common and are distributed across both urban and rural areas. Mapping collision types helps identify crash patterns and supports efforts to improve roadway safety.
 
 ### Fatalities Map
-![Fatalities Map](image.png)
+![Fatalities Map](images/image.png)
 
 Technique:
 This visualization uses an interactive Folium map to display fatal crash locations across Iowa. Each crash is plotted using latitude and longitude coordinates from the FARS dataset. Marker colors represent the number of fatalities associated with each crash.
@@ -156,7 +158,7 @@ Take-Home Message:
 Most fatal crashes in Iowa involved a single fatality, as shown by the large number of green markers across the state. Crashes involving two fatalities are less common, while crashes resulting in three or more fatalities are relatively rare. The map highlights that severe crashes can occur throughout Iowa, but multiple-fatality crashes occur much less frequently than single-fatality incidents.
 
 ### Weather Condition Map
-![Weahter Condition Map](image-4.png)
+![Weahter Condition Map](images/image-4.png)
 
 Technique:
 This visualization uses an interactive Folium map to display fatal crash locations across Iowa. Each crash is plotted using latitude and longitude coordinates from the FARS dataset. Marker colors represent the weather conditions reported at the time of the crash.
